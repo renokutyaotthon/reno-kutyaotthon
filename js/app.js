@@ -88,7 +88,7 @@ const DOGS_DATA = [
     approxAge: false,
     ageCategory: "fiatal",
     ageText: "11 hónapos",
-    virtualOwner: "",
+    virtualOwner: "Ács-Márton Dóra",
     gallery: [
       "images/GAZDIT KERESNEK/K5 (1).jpg",
       "images/GAZDIT KERESNEK/K5 (2).jpg",
@@ -342,7 +342,7 @@ const DOGS_DATA = [
     approxAge: false,
     ageCategory: "idos",
     ageText: "11 éves",
-    virtualOwner: "",
+    virtualOwner: "Ács Kristóf",
     gallery: [
       "images/GAZDIT KERESNEK/K18 (1).jpg",
       "images/GAZDIT KERESNEK/K18 (2).jpg",
@@ -592,7 +592,7 @@ const DOGS_DATA = [
     approxAge: false,
     ageCategory: "felnott",
     ageText: "3 éves",
-    virtualOwner: "",
+    virtualOwner: "Farkas Panni",
     gallery: [
       "images/GAZDIT KERESNEK/K28 (1).jpg",
       "images/GAZDIT KERESNEK/K28 (2).jpg",
@@ -623,7 +623,7 @@ const DOGS_DATA = [
     approxAge: false,
     ageCategory: "felnott",
     ageText: "7 éves",
-    virtualOwner: "",
+    virtualOwner: "Rácz Kristóf",
     gallery: [
       "images/GAZDIT KERESNEK/K29 (1).jpg",
       "images/GAZDIT KERESNEK/K29 (2).jpg",
