@@ -80,30 +80,6 @@ const DOGS_DATA = [
     featured: false
   },
   {
-    id: "k5",
-    name: "Ferike",
-    gender: "kan",
-    size: "kicsi",
-    bornAt: "2025-12",
-    approxAge: false,
-    ageCategory: "fiatal",
-    ageText: "11 hónapos",
-    virtualOwner: "Ács-Márton Dóra",
-    gallery: [
-      "images/GAZDIT KERESNEK/K5 (1).jpg",
-      "images/GAZDIT KERESNEK/K5 (2).jpg",
-      "images/GAZDIT KERESNEK/K5 (3).jpg",
-      "images/GAZDIT KERESNEK/K5 (4).jpg"
-    ],
-    tags: [],
-    description: `
-      <p>Ferike egy tüneményes, vidám energiabomba, aki azonnal belopja magát mindenki szívébe!</p>
-      <p>Ez a 11 hónapos spicc-csivava keverék kisfiú szalmabála alól mentve érkezett hozzánk a testvéreivel együtt, de a múltja helyett ő már csak a játékra és a szeretetre fókuszál.</p>
-      <p>Vagány, aktív és pörgős kis srác, aki imádja az emberek társaságát, szépen sétál pórázon, és a négylábú pajtásaival is mindig vevő egy jó kis szaladgálásra. Benti tartással keresi azt a szerető családot, ahol a közös játéké és a vidám mindennapoké a főszerep!</p>
-    `,
-    featured: false
-  },
-  {
     id: "k6",
     name: "Málna",
     gender: "szuka",
