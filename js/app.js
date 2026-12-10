@@ -37,7 +37,7 @@ const DOGS_DATA = [
     approxAge: false,
     ageCategory: "fiatal",
     ageText: "1.5 éves",
-    virtualOwner: "",
+    virtualOwner: "Ács-Márton Dóra",
     gallery: [
       "images/GAZDIT KERESNEK/K3 (1).jpg",
       "images/GAZDIT KERESNEK/K3 (2).jpg",
