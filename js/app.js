@@ -114,7 +114,7 @@ const DOGS_DATA = [
     approxAge: false,
     ageCategory: "felnott",
     ageText: "5 éves",
-    virtualOwner: "",
+    virtualOwner: "Dr. Gódor Györgyi és Csontos István",
     gallery: [
       "images/GAZDIT KERESNEK/K8 (1).jpg",
       "images/GAZDIT KERESNEK/K8 (2).jpg",
@@ -538,7 +538,7 @@ const DOGS_DATA = [
     approxAge: false,
     ageCategory: "felnott",
     ageText: "2 év",
-    virtualOwner: "",
+    virtualOwner: "Ködmön-Gyeszát Emese",
     gallery: [
       "images/GAZDIT KERESNEK/K27 (1).jpg",
       "images/GAZDIT KERESNEK/K27 (2).jpg",
