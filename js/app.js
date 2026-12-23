@@ -55,31 +55,6 @@ const DOGS_DATA = [
     featured: true
   },
   {
-    id: "k4",
-    name: "Kolos",
-    gender: "kan",
-    size: "kicsi",
-    bornAt: "2025-12",
-    approxAge: false,
-    ageCategory: "fiatal",
-    ageText: "11 hónapos",
-    virtualOwner: "",
-    gallery: [
-      "images/GAZDIT KERESNEK/K4 (1).jpg",
-      "images/GAZDIT KERESNEK/K4 (2).jpg",
-      "images/GAZDIT KERESNEK/K4 (3).jpg",
-      "images/GAZDIT KERESNEK/K4 (4).jpg",
-      "images/GAZDIT KERESNEK/K4 (5).jpg"
-    ],
-    tags: [],
-    description: `
-      <p>Kolos egy tüneményes, 11 hónapos pincser-tacskó keverék kamasz fiú, aki 5-6 hónapos apróságként érkezett a menhelyre a testvéreivel együtt.</p>
-      <p>Mivel itt nevelkedett, az embereket és a gyerekeket tiszta szívéből imádja, egy igazi közvetlen, játékos kiskutya.</p>
-      <p>Ivartalanítva, benti tartással várja az igazi családot, akik rengeteg szeretettel halmozzák el őt.</p>
-    `,
-    featured: false
-  },
-  {
     id: "k6",
     name: "Málna",
     gender: "szuka",
@@ -219,29 +194,6 @@ const DOGS_DATA = [
       <p>Petra a testvérsoros középső kislánya, egy ragyogó fekete szőrű, 5 hónapos tündér!</p>
       <p>Bár a menhely kapuja előtt indult az élete története, a kedvéből és a szívéből ez semmit nem vett el: egy igazán pörgős, lelkes és játékos kiskutya, aki minden közös kalandra vevő.</p>
       <p>Bárkivel pillanatok alatt barátságot köt, tiszta szívéből rajong a figyelmért, és tökéletes családi kedvencként várja az igazi gazdi érkezését!</p>
-    `,
-    featured: false
-  },
-  {
-    id: "k13",
-    name: "Petike",
-    gender: "kan",
-    size: "kozepes",
-    bornAt: "2026-06",
-    approxAge: false,
-    ageCategory: "kolyok",
-    ageText: "5 hónapos",
-    virtualOwner: "",
-    gallery: [
-      "images/GAZDIT KERESNEK/K13 (1).jpg",
-      "images/GAZDIT KERESNEK/K13 (2).jpg",
-      "images/GAZDIT KERESNEK/K13 (3).jpg"
-    ],
-    tags: [],
-    description: `
-      <p>Nézzétek ezt az imádnivaló, mackós pofit! Petike a testvérpár 5 hónapos fekete-barna kisfiú tagja, aki a játékos nyelvnyújtogatós mosolyával mindenkit elvarázsol.</p>
-      <p>Végtelenül kedves, tüneményes és energiával teli kiskutya, aki imádja a közös mókázást, a szaladgálást és a szeretgetést.</p>
-      <p>Bármelyik vidám, aktív család életébe rengeteg mosolyt és napsütést hozna!</p>
     `,
     featured: false
   },
