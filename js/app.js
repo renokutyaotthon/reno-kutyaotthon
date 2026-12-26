@@ -482,36 +482,6 @@ const DOGS_DATA = [
     featured: false
   },
   {
-    id: "k27",
-    name: "Gyémánt",
-    gender: "szuka",
-    size: "kozepes",
-    bornAt: "2024-11",
-    approxAge: false,
-    ageCategory: "felnott",
-    ageText: "2 év",
-    virtualOwner: "Ködmön-Gyeszát Emese",
-    gallery: [
-      "images/GAZDIT KERESNEK/K27 (1).jpg",
-      "images/GAZDIT KERESNEK/K27 (2).jpg",
-      "images/GAZDIT KERESNEK/K27 (3).jpg",
-      "images/GAZDIT KERESNEK/K27 (4).jpg",
-      "images/GAZDIT KERESNEK/K27 (5).jpg",
-      "images/GAZDIT KERESNEK/K27 (6).jpg",
-      "images/GAZDIT KERESNEK/K27 (7).jpg",
-      "images/GAZDIT KERESNEK/K27 (8).jpg",
-      "images/GAZDIT KERESNEK/K27 (9).jpg",
-      "images/GAZDIT KERESNEK/K27 (10).jpg"
-    ],
-    tags: [],
-    description: `
-      <p>Gyémánt egy állatvédő szervezet mentettje: leírhatatlanul rossz állapotban, egy háztól láncra verve vették ki a sanyarú körülményei közül. Borzasztó sorsa volt, ám ennek ellenére hihetetlen módon továbbra is ennyire bízik az emberekben, és egy cseppet sem vesztette el a jóságát.</p>
-      <p>Ő egy igazán imádni való, szinte tökéletes kutyus, akiről egyszerűen nem lehet rosszat mondani. Hihetetlenül barátságos, játékos és kedves természetű, aki imádja az embereket, a gyerekekkel pedig fantasztikusan kijön. Ráadásul igazi béketeremtő: minden egyes kutyatárssal remekül megtalálja a közös hangot.</p>
-      <p>Mindent megérdemel, hogy végre egy szerető gazdára találjon, aki kárpótolja a nehéz múltért! Ha egy csupa szív, vidám és hűséges négylábú társat keresel, Gyémánt tiszta szívvel várja, hogy végre egy igazán gondoskodó család kincse lehessen.</p>
-    `,
-    featured: false
-  },
-  {
     id: "k28",
     name: "King",
     gender: "kan",
@@ -574,6 +544,290 @@ const DOGS_DATA = [
       <p><strong>Fontos információ:</strong> Lucky jelenleg még nem fogadható örökbe, de már lehet rá jelentkezni, valamint személyesen is meg lehet vele ismerkedni a menhelyen! Ha egy okos, hűséges és csodálatos németjuhász társra vágysz, akivel már most el lehet kezdeni az ismerkedést a közös jövő reményében, Lucky izgatottan várja a jelentkezésedet!</p>
     `,
     featured: false
+  },
+{
+    id: "k30",
+    name: "Csoki",
+    gender: "kan",
+    size: "kozepes",
+    bornAt: "2018-12",
+    approxAge: true,
+    ageCategory: "idos",
+    ageText: "8 éves",
+    virtualOwner: "",
+    gallery: [
+      "images/GAZDIT KERESNEK/K30 (1).jpg",
+      "images/GAZDIT KERESNEK/K30 (2).jpg",
+      "images/GAZDIT KERESNEK/K30 (3).jpg",
+      "images/GAZDIT KERESNEK/K30 (4).jpg",
+      "images/GAZDIT KERESNEK/K30 (5).jpg",
+      "images/GAZDIT KERESNEK/K30 (6).jpg",
+      "images/GAZDIT KERESNEK/K30 (7).jpg",
+      "images/GAZDIT KERESNEK/K30 (8).jpg",
+      "images/GAZDIT KERESNEK/K30 (9).jpg",
+      "images/GAZDIT KERESNEK/K30 (10).jpg"
+    ],
+    tags: [],
+    description: `
+      <p>Csoki egy 8 éves, közepes testű, kifejezetten édes, mosolygós és jókedvű kan kutyus, aki Nógrádból érkezett a Rénó Kutyaotthon gondozásába.</p>
+      <p>Igazi társasági lény: nagyon barátságos az emberekkel, imádja a simogatást, és sok szeretetre, törődésre van szüksége. Korábban elhanyagolt egészségügyi állapotban került hozzánk, de ma már biztonságban van, és folyamatos állatorvosi kezelést, gyógyszereket és speciális táplálást kap – immunbetegsége miatt ugyanis kiemelten fontos figyelni arra, hogy mit ehet.</p>
+      <p><strong>Fontos információ:</strong> Csoki egészségügyi állapota miatt egyelőre a felépülésére koncentrálunk, de nagyon hálásak vagyunk mindenkinek, aki virtuális gazdiként vagy támogatással szorít neki a gyógyulásához!</p>
+    `,
+    featured: false
+  },
+  {
+    id: "k31",
+    name: "Pajti",
+    gender: "kan",
+    size: "kicsi",
+    bornAt: "2013-12",
+    approxAge: true,
+    ageCategory: "idos",
+    ageText: "13 éves",
+    virtualOwner: "",
+    gallery: [
+      "images/GAZDIT KERESNEK/K31 (1).jpg",
+      "images/GAZDIT KERESNEK/K31 (2).jpg",
+      "images/GAZDIT KERESNEK/K31 (3).jpg",
+      "images/GAZDIT KERESNEK/K31 (4).jpg",
+      "images/GAZDIT KERESNEK/K31 (5).jpg",
+      "images/GAZDIT KERESNEK/K31 (6).jpg",
+      "images/GAZDIT KERESNEK/K31 (7).jpg"
+    ],
+    tags: [],
+    description: `
+      <p>Pajti a menhelyünk legidősebb lakója: egy 13 éves, jó természetű, fekete tacskó kan, aki 4 éve került hozzánk két társával együtt. Akkor úgy volt, hogy 3 hónap múlva visszatérnek érte, de végül nálunk maradt, és azóta is türelmesen várja a saját, végleges otthonát.</p>
+      <p>Eleinte kell neki egy kis idő, hogy felmérje a helyzetet és bizalmat szavazzon, de ha megismered, egy kifejezetten barátságos, nyugodt kutyus bontakozik ki belőle.</p>
+      <p>Olyan melegszívű, kiegyensúlyozott gazdit keresünk számára, aki értékeli a szenior kutyák békéjét és hűségét – cserébe egy igazán hálás, szerethető társat kap.</p>
+    `,
+    featured: false
+  },
+  {
+    id: "k32",
+    name: "Zselyke",
+    gender: "szuka",
+    size: "kozepes",
+    bornAt: "2025-12",
+    approxAge: true,
+    ageCategory: "fiatal",
+    ageText: "~1 éves",
+    virtualOwner: "",
+    gallery: [
+      "images/GAZDIT KERESNEK/K32 (1).jpg",
+      "images/GAZDIT KERESNEK/K32 (3).jpg",
+      "images/GAZDIT KERESNEK/K32 (4).jpg",
+      "images/GAZDIT KERESNEK/K32 (5).jpg",
+      "images/GAZDIT KERESNEK/K32 (6).jpg",
+      "images/GAZDIT KERESNEK/K32 (7).jpg",
+      "images/GAZDIT KERESNEK/K32 (9).jpg",
+      "images/GAZDIT KERESNEK/K32 (10).jpg",
+      "images/GAZDIT KERESNEK/K32 (11).jpg"
+    ],
+    tags: [],
+    description: `
+      <p>Zselyke egy 1 éves, csodaszép zsemle színű kislány, aki testvérével, Zsanival érkezett hozzánk Nógrádból. Az útjuk nem volt könnyű: érkezésükkor még mindkettőjüket nagyon megviselte az ismeretlen környezet, bizonytalanok voltak, és idő kellett nekik, hogy elhiggyék, itt biztonságban vannak.</p>
+      <p>Zselyke azóta elképesztő fejlődésen ment keresztül! Bár az elején még egy kicsit félénk, ma már sokkal bátrabb, hamar nyit az emberek felé, és megmutatta igazi, végtelenül aranyos, barátságos természetét.</p>
+      <p>Egy türelmes, szerető gazdi mellett gyorsan kivirágzik majd, és csodálatos, hűséges társa lesz a családnak!</p>
+    `,
+    featured: false
+  },
+  {
+    id: "k33",
+    name: "Zsani",
+    gender: "szuka",
+    size: "kozepes",
+    bornAt: "2025-12",
+    approxAge: true,
+    ageCategory: "fiatal",
+    ageText: "~1 éves",
+    virtualOwner: "",
+    gallery: [
+      "images/GAZDIT KERESNEK/K33 (1).jpg",
+      "images/GAZDIT KERESNEK/K33 (2).jpg",
+      "images/GAZDIT KERESNEK/K33 (3).jpg",
+      "images/GAZDIT KERESNEK/K33 (4).jpg",
+      "images/GAZDIT KERESNEK/K33 (5).jpg",
+      "images/GAZDIT KERESNEK/K33 (6).jpg",
+      "images/GAZDIT KERESNEK/K33 (7).jpg",
+      "images/GAZDIT KERESNEK/K33 (8).jpg",
+      "images/GAZDIT KERESNEK/K33 (9).jpg"
+    ],
+    tags: [],
+    description: `
+      <p>Zsani egy 1 éves, gyönyörű feketés bundájú kislány, aki testvérével, Zselykével együtt tette meg a hosszú utat Nógrádból a menhelyünkre. Amikor megérkeztek, még nagyon félénkek és bizonytalanok voltak, mindent a saját tempójukban kellett felfedezniük.</p>
+      <p>Azóta viszont Zsani is hatalmasat lépett előre: napról napra bátrabb, és bár elsőre még kicsit visszahúzódóbb, hamar nyit az emberek felé, és egy igazán kedves, barátságos kutyus bújik elő belőle.</p>
+      <p>Olyan nyugodt, szerető otthonba várjuk, ahol tovább bontakoztathatja a bizalmát – cserébe egy mérhetetlenül hálás, édes társat kap a gazdija!</p>
+    `,
+    featured: false
+  },
+  {
+    id: "k34",
+    name: "Hapci",
+    gender: "szuka",
+    size: "kicsi",
+    bornAt: "2024-12",
+    approxAge: true,
+    ageCategory: "felnott",
+    ageText: "2 éves",
+    virtualOwner: "",
+    gallery: [
+      "images/GAZDIT KERESNEK/K34 (1).jpg",
+      "images/GAZDIT KERESNEK/K34 (2).jpg",
+      "images/GAZDIT KERESNEK/K34 (3).jpg",
+      "images/GAZDIT KERESNEK/K34 (4).jpg",
+      "images/GAZDIT KERESNEK/K34 (5).jpg",
+      "images/GAZDIT KERESNEK/K34 (6).jpg",
+      "images/GAZDIT KERESNEK/K34 (7).jpg",
+      "images/GAZDIT KERESNEK/K34 (8).jpg"
+    ],
+    tags: [],
+    description: `
+      <p>Hapci egy 2 éves, bájos bézs bundájú szuka kutyus, aki testvérével, Szendével együtt születése óta a menhelyünkön él – az anyukájukat Lajosmizsén, egy benzinkút tujafája alatt mentették meg.</p>
+      <p>Mivel sosem volt még gazdájuk, az elején kicsit félősebbek, de Hapci már szépen nyit az emberek felé, és megmutatja, mennyire aranyos, aktív kislány.</p>
+      <p>Jól kijön emberekkel és kutyusokkal egyaránt, igazi mozgékony társ a mindennapokban. Olyan türelmes, szeretetteljes családot keresünk neki, ahol végre megtapasztalhatja, milyen egy igazi otthon!</p>
+    `,
+    featured: false
+  },
+  {
+    id: "k35",
+    name: "Szende",
+    gender: "szuka",
+    size: "kicsi",
+    bornAt: "2024-12",
+    approxAge: true,
+    ageCategory: "felnott",
+    ageText: "2 éves",
+    virtualOwner: "",
+    gallery: [
+      "images/GAZDIT KERESNEK/K35 (1).jpg",
+      "images/GAZDIT KERESNEK/K35 (2).jpg",
+      "images/GAZDIT KERESNEK/K35 (3).jpg",
+      "images/GAZDIT KERESNEK/K35 (4).jpg",
+      "images/GAZDIT KERESNEK/K35 (5).jpg",
+      "images/GAZDIT KERESNEK/K35 (6).jpg",
+      "images/GAZDIT KERESNEK/K35 (7).jpg"
+    ],
+    tags: [],
+    description: `
+      <p>Szende egy 2 éves, különleges, feketés-bézs bundájú szuka kutyus, aki testvérével, Hapcival együtt Lajosmizséről, egy benzinkút mellől került hozzánk – gyakorlatilag a menhelyen nőtt fel.</p>
+      <p>Elsőre még egy picit óvatosabb, de szépen bátorodik és nyit az emberek felé, közben pedig végtelenül kedves, aktív és játékos.</p>
+      <p>Emberek és kutyatársak mellett is jól érzi magát. Egy olyan türelmes gazdira vár, aki megadja neki a bizalomépítéshez szükséges időt, cserébe egy hálás, életvidám társat kap!</p>
+    `,
+    featured: false
+  },
+  {
+    id: "k36",
+    name: "Rozi",
+    gender: "szuka",
+    size: "kozepes",
+    bornAt: "2023-12",
+    approxAge: true,
+    ageCategory: "felnott",
+    ageText: "3 éves",
+    virtualOwner: "",
+    gallery: [
+      "images/GAZDIT KERESNEK/K36 (1).jpg",
+      "images/GAZDIT KERESNEK/K36 (2).jpg",
+      "images/GAZDIT KERESNEK/K36 (3).jpg",
+      "images/GAZDIT KERESNEK/K36 (4).jpg",
+      "images/GAZDIT KERESNEK/K36 (5).jpg",
+      "images/GAZDIT KERESNEK/K36 (6).jpg",
+      "images/GAZDIT KERESNEK/K36 (7).jpg",
+      "images/GAZDIT KERESNEK/K36 (8).jpg",
+      "images/GAZDIT KERESNEK/K36 (9).jpg",
+      "images/GAZDIT KERESNEK/K36 (10).jpg"
+    ],
+    tags: [],
+    description: `
+      <p>Rozi egy 3 éves, kifejezetten aktív, barátságos szuka kutyus, aki rajong az emberekért. Fiatalon egy galamb elkapása miatt került nehéz helyzetbe – ami bár a kutya ösztöneiből fakad, az előző gazdája mégis altatni akarta –, szerencsére azonban új esélyt kapott, és a természete semmit nem veszített a kedvességéből.</p>
+      <p>Más kutyákkal is jól kijön, pórázon szépen sétál, és hatalmas szüksége van figyelemre, közös mozgásra és szeretetre.</p>
+      <p>Mivel nagyon kreatív módokon tud kerítésen átszökni, kizárólag benti tartásra ajánljuk, ahol biztonságban, a család részeként élhet. Ha egy pörgős, hűséges társat keresel, Rozi tiszta szívből várja a jelentkezésedet!</p>
+    `,
+    featured: false
+  },
+  {
+    id: "k37",
+    name: "Rénó",
+    gender: "kan",
+    size: "kozepes",
+    bornAt: "2018-12",
+    approxAge: true,
+    ageCategory: "idos",
+    ageText: "8 éves",
+    virtualOwner: "",
+    gallery: [
+      "images/GAZDIT KERESNEK/K37 (1).jpg",
+      "images/GAZDIT KERESNEK/K37 (2).jpg",
+      "images/GAZDIT KERESNEK/K37 (3).jpg",
+      "images/GAZDIT KERESNEK/K37 (4).jpg",
+      "images/GAZDIT KERESNEK/K37 (5).jpg"
+    ],
+    tags: [],
+    description: `
+      <p>Rénó egy 8 éves, kifejezetten fiatalos, nyugodt kan kutyus, aki a korát meghazudtoló módon, szinte észrevétlenül hordja az éveit. Egy elhagyatott tanyáról került gondozásunkba, ahol korábban nagyon nehéz körülmények között élt, ma már azonban biztonságban várja a gazdáját.</p>
+      <p>Eleinte még kicsit félénk, de szépen nyit az emberek felé: barátságos, nagyon édes, szeretetteljes természetű társ.</p>
+      <p>Olyan türelmes, gondoskodó családot keresünk számára, aki megadja neki a békét és a figyelmet, amire mindig is szüksége volt.</p>
+    `,
+    featured: false
+  },
+  {
+    id: "k38",
+    name: "Mami",
+    gender: "szuka",
+    size: "nagy",
+    bornAt: "2016-12",
+    approxAge: true,
+    ageCategory: "idos",
+    ageText: "10 éves",
+    virtualOwner: "",
+    gallery: [
+      "images/GAZDIT KERESNEK/K38 (1).jpg",
+      "images/GAZDIT KERESNEK/K38 (2).jpg",
+      "images/GAZDIT KERESNEK/K38 (3).jpg",
+      "images/GAZDIT KERESNEK/K38 (4).jpg",
+      "images/GAZDIT KERESNEK/K38 (5).jpg",
+      "images/GAZDIT KERESNEK/K38 (6).jpg",
+      "images/GAZDIT KERESNEK/K38 (7).jpg",
+      "images/GAZDIT KERESNEK/K38 (8).jpg"
+    ],
+    tags: [],
+    description: `
+      <p>Mami egy 10 éves, kifejezetten kedves, kiegyensúlyozott szuka kutyus, aki Lajosmizséről kóborolt be hozzánk, és azóta a Rénó Kutyaotthon gondozásában várja, hogy végre valaki észrevegye. Remekül kijön más kutyákkal, és kifejezetten barátságos mind a felnőttekkel, mind a gyerekekkel, így könnyen beilleszkedik akár egy meglévő csapatba is.</p>
+      <p>Olyan békés, szerető otthont keresünk számára, ahol kiszámítható napirend, közös séták és sok figyelem mellett, a család megbecsült tagjaként élheti a mindennapjait.</p>
+    `,
+    featured: false
+  },
+  {
+    id: "k42",
+    name: "Benne",
+    gender: "kan",
+    size: "kozepes",
+    bornAt: "2024-06",
+    approxAge: true,
+    ageCategory: "felnott",
+    ageText: "~2.5 éves",
+    virtualOwner: "",
+    gallery: [
+      "images/GAZDIT KERESNEK/K42 (1).jpg",
+      "images/GAZDIT KERESNEK/K42 (2).jpg",
+      "images/GAZDIT KERESNEK/K42 (3).jpg",
+      "images/GAZDIT KERESNEK/K42 (4).jpg",
+      "images/GAZDIT KERESNEK/K42 (5).jpg",
+      "images/GAZDIT KERESNEK/K42 (6).jpg",
+      "images/GAZDIT KERESNEK/K42 (7).jpg",
+      "images/GAZDIT KERESNEK/K42 (8).jpg",
+      "images/GAZDIT KERESNEK/K42 (9).jpg",
+      "images/GAZDIT KERESNEK/K42 (10).jpg",
+      "images/GAZDIT KERESNEK/K42 (11).jpg",
+      "images/GAZDIT KERESNEK/K42 (12).jpg"
+    ],
+    tags: [],
+    description: `
+      <p>Benne egy 2,5 éves, gyönyörű zsemle színű kan kutyus, aki a Ladánybenei Önkormányzattól került gondozásunkba.</p>
+      <p>Rettentően barátságos, csupa szív természetű fiú, aki pillanatok alatt belopja magát az ember szívébe. Emellett rendkívül intelligens, könnyen tanítható, és pórázon is nagyon szépen sétál, így igazi öröm vele minden közös séta és foglalkozás.</p>
+      <p>Más kutyákkal is remekül kijön, kiegyensúlyozott, jó természetű társ. Ha egy okos, kedves és ragaszkodó kutyust keresel, akivel élmény a mindennapi közös élet, Benne boldogan indulna veled haza!</p>
+    `,
+    featured: false
   }
 ];
 
@@ -625,9 +879,9 @@ function getDogAgeCategory(dog) {
     return dog.ageCategory || "felnott";
   }
 
-  if (totalMonths <= 6) return "kolyok";   // 0–6 hónapos
-  if (totalMonths <= 18) return "fiatal";  // 7–18 hónapos
-  if (totalMonths < 96) return "felnott";  // 1,5–8 éves (19–95 hónap)
+  if (totalMonths < 12) return "kolyok";   // 0–11 hónapos (1 éves kor alatt)
+  if (totalMonths < 24) return "fiatal";   // 1–2 éves (12–23 hónap)
+  if (totalMonths < 96) return "felnott";  // 2–8 éves (24–95 hónap)
   return "idos";                           // 8 éves kortól (96+ hónap)
 }
 
